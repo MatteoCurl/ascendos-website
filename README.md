@@ -31,16 +31,29 @@ Marketing site for **Ascendos**, an AI lead-system agency for UK remodeling and 
 
 Just open `index.html` in any browser — there's nothing to build or install.
 
+> **Canonical source:** `ascendos-website/index.html` is the **only** copy of the site. Any earlier `ascendos_3.html` in `Downloads/` has been archived to `Downloads/_archive/` to prevent edits from going out of sync with GitHub.
+
 ## Deploying changes
 
+The repo ships with a one-command publish helper that stages every change, commits with an auto-timestamp message, and pushes:
+
 ```bash
-# Edit index.html, then:
+# macOS / Linux / Git Bash on Windows
+./publish.sh                      # auto-message
+./publish.sh "Hero copy tweak"    # custom message
+
+# Windows cmd / PowerShell
+publish.bat
+publish.bat "Hero copy tweak"
+```
+
+GitHub Pages auto-rebuilds within ~60 seconds. If you prefer the long form:
+
+```bash
 git add index.html
 git commit -m "Your change description"
 git push
 ```
-
-GitHub Pages will redeploy automatically within a minute.
 
 ---
 
